@@ -1,2 +1,10 @@
-# InputNumero2d2
-Input numero y calculo es para la entrega x puntos con Parquimetro y atletico
+﻿# input-numero-consola
+
+## Descripción
+Ejercicio de consola para entrada/validación de números.
+
+## Tecnologías
+- C# / .NET (consola)
+
+## Objetivo
+Practicar lectura y validación de datos numéricos en consola.
